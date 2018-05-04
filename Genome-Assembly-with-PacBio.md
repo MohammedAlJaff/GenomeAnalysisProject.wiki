@@ -6,13 +6,13 @@ Genome Assembly with PacBio
 (http://canu.readthedocs.io/en/latest/tutorial.html#outputs)
 ### READS
 
-<p>e_faecium.correctedReads.fasta.gz - The reads after correction.
+_e_faecium.correctedReads.fasta.gz_ - The reads after correction.
 
-e_faecium.trimmedReads.fasta.gz - The corrected reads after overlap based trimming.
+_e_faecium.trimmedReads.fasta.gz_ - The corrected reads after overlap based trimming.
 
 ### SEQUENCE
-e_faecium.contigs.fasta - Everything which could be assembled and is the primary assembly, including both unique and repetitive elements.
+_e_faecium.contigs.fasta_ - Everything which could be assembled and is the primary assembly, including both unique and repetitive elements.
 
-e_faecium.unitigs.fasta - Contigs, split at alternate paths in the graph.
+_e_faecium.unitigs.fasta_ - Contigs, split at alternate paths in the graph.
 
-e_faecium.unassembled.fasta - Reads and low-coverage contigs which could not be incorporated into the primary assembly. 
+_e_faecium.unassembled.fasta_ - Reads and low-coverage contigs which could not be incorporated into the primary assembly. 
