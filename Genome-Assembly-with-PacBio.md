@@ -6,11 +6,9 @@ Genome Assembly with PacBio
 (http://canu.readthedocs.io/en/latest/tutorial.html#outputs)
 ### READS
 
-e_faecium.correctedReads.fasta.gz
-The reads after correction.
+<p>e_faecium.correctedReads.fasta.gz - The reads after correction.
 
-e_faecium.trimmedReads.fasta.gz
-The corrected reads after overlap based trimming.
+e_faecium.trimmedReads.fasta.gz - The corrected reads after overlap based trimming.
 
 ### SEQUENCE
 e_faecium.contigs.fasta 
