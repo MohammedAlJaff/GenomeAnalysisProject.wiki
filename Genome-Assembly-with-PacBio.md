@@ -11,11 +11,8 @@ Genome Assembly with PacBio
 e_faecium.trimmedReads.fasta.gz - The corrected reads after overlap based trimming.
 
 ### SEQUENCE
-e_faecium.contigs.fasta 
-Everything which could be assembled and is the primary assembly, including both unique and repetitive elements.
+e_faecium.contigs.fasta - Everything which could be assembled and is the primary assembly, including both unique and repetitive elements.
 
-e_faecium.unitigs.fasta
-Contigs, split at alternate paths in the graph.
+e_faecium.unitigs.fasta - Contigs, split at alternate paths in the graph.
 
-e_faecium.unassembled.fasta
-Reads and low-coverage contigs which could not be incorporated into the primary assembly. 
+e_faecium.unassembled.fasta - Reads and low-coverage contigs which could not be incorporated into the primary assembly. 
