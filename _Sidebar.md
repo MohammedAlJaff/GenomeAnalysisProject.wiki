@@ -1,4 +1,0 @@
-HEj 
-dude 
-bro
-bruh
