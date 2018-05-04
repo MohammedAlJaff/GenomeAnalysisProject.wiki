@@ -2,7 +2,8 @@ Genome Assembly with PacBio
 
 
 
-## output files from Canu 
+## Output files from Canu
+(http://canu.readthedocs.io/en/latest/tutorial.html#outputs)
 ### READS
 
 <prefix>.correctedReads.fasta.gz
