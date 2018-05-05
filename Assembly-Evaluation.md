@@ -8,6 +8,18 @@ After evaluating the Canu Pacbio assembly, I evaluated the quality of the assemb
 ![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/quast/ref_seqs_from_zhang.png)
 
 
+### Quast Evaluation - Basic stats. 
+
+Most of the stats looked fairly good.
+
+Issue: Im slightly worried about the misassembeled contigts. First, 
+Second, I cant seem to clear information about what misassembly actually means which leads to alot of uncertainty weather or not quality of the assembly is passable. 
+
+ASK!
+
+ANS/UPDATE: 
+
+
 ![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/quast/stats_quast.png)
 
 
@@ -19,7 +31,6 @@ After evaluating the Canu Pacbio assembly, I evaluated the quality of the assemb
 
  
 
-### Quast Evaluation - Basic stats. 
 
 
 
