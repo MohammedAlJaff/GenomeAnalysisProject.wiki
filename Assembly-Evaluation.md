@@ -1,9 +1,8 @@
 # Assembly Evaluation
 
-## Assembly evaluation w.r.t refernce
+## Assembly evaluation w.r.t reference
 
-
-
+After evaluating the Canu Pacbio assembly, I evaluated the quality of the assembly using QUAST and comparing the assembly with the final complete genome 
 
 
 
