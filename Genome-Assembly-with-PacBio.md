@@ -1,8 +1,9 @@
-Genome Assembly with PacBio
-
-8 contigs were generated when performing genome assembly using Canu and only the pacbio reads. 
+# Genome Assembly with PacBio
 
 
+8 contigs were generated when performing genome assembly using Canu and only the pacbio reads as shown below the the command line snippet from the Canu report.
+
+![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/canu_assembly_contigs.png)
 
 
 ## Output files from Canu
