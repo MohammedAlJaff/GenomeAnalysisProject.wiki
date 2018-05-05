@@ -5,7 +5,7 @@
 ### Intro & Building ref_genome from Zhang et al
 After evaluating the Canu Pacbio assembly, I evaluated the quality of the assembly using QUAST and comparing the assembly with the final complete genome from Zhang et al. All fasta files from Zhang et al (see figure below) were concatonated into a single fasta file labeled ref_genome. 
 
-![Aaaa](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/ref_seqs_from_zhang.png)
+![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/quast/ref_seqs_from_zhang.png)
 
 
 ![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/quast/stats_quast.png)
