@@ -13,3 +13,10 @@
 
 # 9 may
 - Download and locally install MUMmer 3.
+
+# 10 maj 
+
+- issues with mummer 3: can't find a way to open either .gp or .ps scripts
+
+- BIG ISSUE: My Pacbio assembly is gone! Dont know what to do. Re-submitting the pacbio assembly
+- BIG ISSUE: In addidtion, my git objects file is huge. Github does not accept it meaning i can not push from rackham. Attempting to clear this.......
