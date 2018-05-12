@@ -6,6 +6,28 @@ The project involves recreating some of the results obtained by Zhang et in the 
 
 Objectives:
 Outline of steps: 
+
+
+
 Data used: 
 Detailed plan: 
+
+Genome Assembly with PacBio reads
+Assembly Evaluation
+Structural and Functional annotation
+Synteny comparison with closely a related genomes
+RNA-Seq reads alignment against assembled genome
+Differential expression analysis between rich medium and heat-inactivated serum conditions. 
+
+
+
+
+
+
+
+
+
+
+
+
 
