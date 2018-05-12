@@ -34,17 +34,30 @@ Differential expression analysis between rich medium and heat-inactivated serum 
 
 
 **Genome Assembly with PacBio reads:**. 
+
+_Software:_
+
 ***
 **Assembly Evaluation:**
+
+_Software:_
 ***
 
 **Structural and Functional annotation:**
+
+_Software:_
 ***
 **Synteny comparison with closely a related genomes:**
+
+_Software:_
 ***
 **RNA-Seq reads alignment against assembled genome:**
+
+_Software:_
 ***
 **Differential expression analysis between rich medium and heat-inactivated serum conditions:** 
+
+_Software:_
 ***
 
 
