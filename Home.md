@@ -37,10 +37,22 @@ Data used:
 
 _Software:_ Canu - A de novo whole-genome shotgun assembler espessially designed for long read sequencing technologies. 
 
-_Data input:_
+_Data input:_ PacBio reads
 
 _Data output:_
 
+    Sequences saved:
+    Contigs       -> 'efaecium.contigs.fasta'
+    Unassembled   -> 'efaecium.unassembled.fasta'
+    Unitigs       -> 'efaecium.unitigs.fasta'
+
+    Read layouts saved:
+    Contigs       -> 'efaecium.contigs.layout'.
+    Unitigs       -> 'efaecium.unitigs.layout'.
+
+    Graphs saved:
+    Contigs       -> 'efaecium.contigs.gfa'.
+    Unitigs       -> 'efaecium.unitigs.gfa'.
 ***
 **Assembly Evaluation:**
 
@@ -49,22 +61,11 @@ _Software:_
 
 **MUMerplot** uses the output from mummer 3 core sub programs and generates an alignment dot-plot comparing two aligned assembles of the similarities between them.
 
-_Data input:_ PacBio reads. 
+_Data input:_  
 
 _Data output:_
- 
-Sequences saved:
---   Contigs       -> 'efaecium.contigs.fasta'
---   Unassembled   -> 'efaecium.unassembled.fasta'
---   Unitigs       -> 'efaecium.unitigs.fasta'
---
--- Read layouts saved:
---   Contigs       -> 'efaecium.contigs.layout'.
---   Unitigs       -> 'efaecium.unitigs.layout'.
---
--- Graphs saved:
---   Contigs       -> 'efaecium.contigs.gfa'.
---   Unitigs       -> 'efaecium.unitigs.gfa'.
+
+
 ***
 
 **Structural and Functional annotation:**
