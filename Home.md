@@ -45,13 +45,26 @@ _Data output:_
 **Assembly Evaluation:**
 
 _Software:_ 
-QUAST - Evaluatues how good a newly generated genome assembly is. Works with and without a reference genome. In the project we use the sequenced genome of E. facieum as the reference genome to compare our assembled genome with. 
+**QUAST** - Evaluatues how good a newly generated genome assembly is. Works with and without a reference genome. In the project we use the sequenced genome of E. facieum as the reference genome to compare our assembled genome with. 
 
-MUMerplot uses the output from mummer 3 core sub programs and generates an alignment dot-plot comparing two aligned assembles of the similarities between them.
+**MUMerplot** uses the output from mummer 3 core sub programs and generates an alignment dot-plot comparing two aligned assembles of the similarities between them.
 
-_Data input:_
+_Data input:_ PacBio reads. 
 
 _Data output:_
+ 
+Sequences saved:
+--   Contigs       -> 'efaecium.contigs.fasta'
+--   Unassembled   -> 'efaecium.unassembled.fasta'
+--   Unitigs       -> 'efaecium.unitigs.fasta'
+--
+-- Read layouts saved:
+--   Contigs       -> 'efaecium.contigs.layout'.
+--   Unitigs       -> 'efaecium.unitigs.layout'.
+--
+-- Graphs saved:
+--   Contigs       -> 'efaecium.contigs.gfa'.
+--   Unitigs       -> 'efaecium.unitigs.gfa'.
 ***
 
 **Structural and Functional annotation:**
