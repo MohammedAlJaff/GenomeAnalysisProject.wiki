@@ -25,3 +25,19 @@
 
 - New genome pacbio assembly done and complete output has been rsynced to local machine. 
 
+- Performed genome annotation with the pacbio contig assembly. 
+got the following out putfiles:
+[20:25:20] Output files:
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.log
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.fna
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.gff
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.ffn
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.tbl
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.faa
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.fsa
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.tsv
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.txt
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.sqn
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.gbk
+[20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.err
+
