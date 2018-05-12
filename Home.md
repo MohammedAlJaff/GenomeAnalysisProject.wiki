@@ -35,7 +35,7 @@ Differential expression analysis between rich medium and heat-inactivated serum 
 
 **Genome Assembly with PacBio reads:**. 
 
-_Software:_
+_Software:_ Canu - A de novo whole-genome shotgun assembler espessially designed for long read sequencing technologies. 
 
 _Data input:_
 
@@ -44,7 +44,10 @@ _Data output:_
 ***
 **Assembly Evaluation:**
 
-_Software:_
+_Software:_ 
+QUAST - Evaluatues how good a newly generated genome assembly is. Works with and without a reference genome. In the project we use the sequenced genome of E. facieum as the reference genome to compare our assembled genome with. 
+
+MUMerplot uses the output from mummer 3 core sub programs and generates an alignment dot-plot comparing two aligned assembles of the similarities between them.
 
 _Data input:_
 
