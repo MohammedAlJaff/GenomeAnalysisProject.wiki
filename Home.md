@@ -37,27 +37,51 @@ Differential expression analysis between rich medium and heat-inactivated serum 
 
 _Software:_
 
+_Data input:_
+
+_Data output:_
+
 ***
 **Assembly Evaluation:**
 
 _Software:_
+
+_Data input:_
+
+_Data output:_
 ***
 
 **Structural and Functional annotation:**
 
 _Software:_
+
+_Data input:_
+
+_Data output:_
 ***
 **Synteny comparison with closely a related genomes:**
 
 _Software:_
+
+_Data input:_
+
+_Data output:_
 ***
 **RNA-Seq reads alignment against assembled genome:**
 
 _Software:_
+
+_Data input:_
+
+_Data output:_
 ***
 **Differential expression analysis between rich medium and heat-inactivated serum conditions:** 
 
 _Software:_
+
+_Data input:_
+
+_Data output:_
 ***
 
 
