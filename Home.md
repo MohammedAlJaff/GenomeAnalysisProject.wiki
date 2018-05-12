@@ -73,9 +73,36 @@ _Data output:_
 _Software:_ 
 ** **
 
-_Data input:_
+_Data input:_ contig.fasta from the CANU out (pacbio reads assembly)
 
 _Data output:_
+
+    Output files:
+    efaecium.log - Contains all the output that Prokka produced during its run. This is a record of what settings you used, even if the --quiet option was enabled.
+
+    efaecium.fna - Nucleotide FASTA file of the input contig sequences.
+
+    efaecium.gff - This is the master annotation in GFF3 format, containing both sequences and annotations. It can be viewed directly in Artemis or IGV.
+
+    efaecium.ffn - Nucleotide FASTA file of all the prediction transcripts (CDS, rRNA, tRNA, tmRNA, misc_RNA)
+
+    
+    efaecium.tbl - Feature Table file, used by "tbl2asn" to create the .sqn file.
+    
+    efaecium.faa - Protein FASTA file of the translated CDS sequences.
+    
+    efaecium.fsa - Nucleotide FASTA file of the input contig sequences, used by "tbl2asn" to create the .sqn file. It is mostly the same as the .fna file, but with extra Sequin tags in the sequence description lines.
+    
+    efaecium.tsv - Tab-separated file of all features: locus_tag,ftype,len_bp,gene,EC_number,COG,product
+
+    efaecium.txt - Statistics relating to the annotated features found.
+
+    efaecium.sqn - An ASN1 format "Sequin" file for submission to Genbank. It needs to be edited to set the correct taxonomy, authors, related publication etc.
+
+    efaecium.gbk - This is a standard Genbank file derived from the master .gff. If the input to prokka was a multi-FASTA, then this will be a multi-Genbank, with one record for each sequence.
+
+    efaecium.err - Unacceptable annotations - the NCBI discrepancy report.
+
 ***
 **Synteny comparison with closely a related genomes:**
 
