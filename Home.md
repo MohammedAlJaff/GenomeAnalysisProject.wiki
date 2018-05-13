@@ -106,15 +106,26 @@ _Data output:_
 ***
 **Synteny comparison with closely a related genomes:**
 
-_Software:_
+_Software:_ **Satsuma(MAYBE)**
 
-_Data input:_
+_Data input:_ 
 
 _Data output:_
+
 ***
 **RNA-Seq reads alignment against assembled genome:**
 
-_Software:_
+_Software:_ **BWA(UPPMAX)**  A bioinformatics package for mapping low-divergent sequences against a reference genome (in our case the PacBio genome assembly). Requires genomes without exon-intron structures. 
+
+**SAMtools(MAYBE)** -  SAMtools provides various utilities for manipulating alignments in the SAM format, including sorting, merging, indexing and generating alignments in a per-position format.
+
+Notes:
+
+- Alignment files in SAM format are extremely heavy, so generating BAM files is strongly recommended.
+32
+
+- In the process of obtaining a position-sorted final alignment, it is easy to generate several intermediate and dispensable files of large sizes. To avoid this, make sure that you ​pipe all your SAMtools inputs and outputs in one command to obtain directly a sorted BAM output file when you align your reads against an assembly.
+
 
 _Data input:_
 
