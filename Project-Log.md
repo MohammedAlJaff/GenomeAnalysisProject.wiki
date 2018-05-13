@@ -14,14 +14,14 @@
 # 9 may
 - Download and locally install MUMmer 3.
 
-# 10 maj 
+# 10 may 
 
 - issues with mummer 3: can't find a way to open either .gp or .ps scripts
 
 - BIG ISSUE: My Pacbio assembly is gone! Dont know what to do. Re-submitting the pacbio assembly
 - BIG ISSUE: In addidtion, my git objects file is huge. Github does not accept it meaning i can not push from rackham. Attempting to clear this.......
 
-# 12 maj
+# 12 may
 
 - New genome pacbio assembly done and complete output has been rsynced to local machine. 
 
@@ -41,3 +41,7 @@ got the following out putfiles:
 [20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.gbk
 [20:25:20] /home/mohamma/genome_analysis/genome_analysis_project_data/prokka_annotation_raw_output/efaecium.err
 
+# 13 may
+
+- Downloaded IGV
+- Currently writing Prokka section in wiki....
