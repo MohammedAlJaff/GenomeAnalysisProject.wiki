@@ -28,7 +28,7 @@ The project involves recreating some of the results obtained by Zhang et in the 
 
 **Genome Assembly with PacBio reads:**. 
 
-_Software:_ Canu - A de novo whole-genome shotgun assembler espessially designed for long read sequencing technologies. 
+_Software:_ **Canu** - A de novo whole-genome shotgun assembler espessially designed for long read sequencing technologies. 
 
 _Data input:_ PacBio reads
 
@@ -128,7 +128,7 @@ _Data output:_
 
 _Software:_ **HTSeq(UPPMAX)** - A Python package that will be used for counting reads that map on genomic features.
 
-**DESeq2(UPPMAX & LOCAL)** - An R package included in Bioconductor to estimate variance-mean dependence in the counted reads against gene features under different conditions, and test for differential expression based.
+_Software:_ **DESeq2(UPPMAX & LOCAL)** - An R package included in Bioconductor to estimate variance-mean dependence in the counted reads against gene features under different conditions, and test for differential expression based.
 
 Notes (HISeq):
 
@@ -141,7 +141,14 @@ _Data input:_
 _Data output:_
 ***
 
+**Visualization Tools**
 
+_Software:_ **IGV** -  is a visualization tool for interactive exploration of large, integrated genomic datasets useful to analyse different data types (short and long reads and genomic annotation).
+
+_Software:_ **Artemis_Comparison_Tool(ACT)** ​is another visualization tool especially designed for displaying pairwise comparisons between two or more DNA sequences (obtained with BLAST)
+_Data input:_
+
+_Data output:_
 
 
 
