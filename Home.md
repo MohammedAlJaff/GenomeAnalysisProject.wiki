@@ -99,7 +99,7 @@ _Data output:_
 ***
 **Synteny comparison with closely a related genomes:**
 
-_Software:_ **Satsuma(MAYBE)**
+_Software:_ **Satsuma(MAYBE)** - Satsuma is a whole-genome synteny alignment program. It takes two genomes, computes alignments, and then keeps only the parts that are orthologous, i.e. following the conserved order and orientation of features, such as protein coding genes, non-coding genes, or neutral sequences. Satsuma does not require any pre-processing, such as repeat masking, since it will automatically detect ambiguous mappings (from http://satsuma.sourceforge.net/)
 
 _Data input:_ 
 
@@ -110,7 +110,7 @@ _Data output:_
 
 _Software:_ **BWA(UPPMAX)**  A bioinformatics package for mapping low-divergent sequences against a reference genome (in our case the PacBio genome assembly). Requires genomes without exon-intron structures. 
 
-**SAMtools(MAYBE)** -  SAMtools provides various utilities for manipulating alignments in the SAM format, including sorting, merging, indexing and generating alignments in a per-position format.
+_Software:_ **SAMtools(MAYBE)** -  SAMtools provides various utilities for manipulating alignments in the SAM format, including sorting, merging, indexing and generating alignments in a per-position format.
 
 Notes:
 
