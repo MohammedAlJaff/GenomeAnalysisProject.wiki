@@ -63,6 +63,8 @@ _Data output:_
 
 **Structural and Functional annotation:**
 
+Once we have assembled our genome/metagenome, the next step is to predict what genetic elements it encodes. ​A good complement to our annotation is attaching biological information to our predicted genetic elements, such as the biochemical function they perform, or the biological process they are involved in. ​The best strategy is to use software pipelines that combine several programs in an automated way. Although they are a great starting point, these automatic approaches usually make mistakes and might require of extensive manual curation. (from the student manual)
+
 _Software:_ 
 **Prokka** - A software pipeline (ie many programs linked in a ssequences) thats tools to perform structural and functional annoations of prokaryottic genomes. Prokka, both predicts as well as identifies predicted sequences. 
 
@@ -108,6 +110,8 @@ _Data output:_
 ***
 **RNA-Seq reads alignment against assembled genome:**
 
+Aligning reads against a reference can be something you want to do either to determine the reads coverage, to improve or correct an assembly, or to account for differential expression of certain genes, among others. (from the student manual)
+
 _Software:_ **BWA(UPPMAX)**  A bioinformatics package for mapping low-divergent sequences against a reference genome (in our case the PacBio genome assembly). Requires genomes without exon-intron structures. 
 
 _Software:_ **SAMtools(MAYBE)** -  SAMtools provides various utilities for manipulating alignments in the SAM format, including sorting, merging, indexing and generating alignments in a per-position format.
@@ -126,6 +130,11 @@ _Data output:_
 ***
 **Differential expression analysis between rich medium and heat-inactivated serum conditions:** 
 
+After mapping RNA reads to a reference, we want to know how many reads map to different genomic features (i. e. genes) or to a specific contigs which is important because we are looking at the expression of particular genes and doing a differential expression analysis. (from the student manual)
+
+To compare gene expression between samples, first, we need to count the amount of reads that maps against each gene, and then we determine the differences between them. Once you have the count table with the number of reads mapped to each gene we can run the differential expression analysis on it: 
+
+
 _Software:_ **HTSeq(UPPMAX)** - A Python package that will be used for counting reads that map on genomic features.
 
 _Software:_ **DESeq2(UPPMAX & LOCAL)** - An R package included in Bioconductor to estimate variance-mean dependence in the counted reads against gene features under different conditions, and test for differential expression based.
@@ -142,6 +151,8 @@ _Data output:_
 ***
 
 **Visualization Tools**
+
+Sometimes we will need to visually analyse and inspect genome features (annotation, genome comparisons, mapping reads, etc). Here are a couple of tools that will be useful for that purpose.(from the student manual)
 
 _Software:_ **IGV** -  is a visualization tool for interactive exploration of large, integrated genomic datasets useful to analyse different data types (short and long reads and genomic annotation).
 
