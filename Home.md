@@ -71,7 +71,7 @@ _Data output:_
 **Structural and Functional annotation:**
 
 _Software:_ 
-** **
+**Prokka** - A software pipeline (ie many programs linked in a ssequences) thats tools to perform structural and functional annoations of prokaryottic genomes. Prokka, both predicts as well as identifies predicted sequences. 
 
 _Data input:_ contig.fasta from the CANU out (pacbio reads assembly)
 
