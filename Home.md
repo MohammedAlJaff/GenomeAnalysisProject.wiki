@@ -1,15 +1,8 @@
 Welcome to the GenomeAnalysisProject wiki!
 
-On this wiki you'll have the preliminary project plan for the Project part of the Course Genome Analysis.
-The project involves recreating some of the results obtained by Zhang et in the articel: 
-
-
 Objectives:
-: 
-
-
-
-Data used: 
+On this wiki you'll have the preliminary project plan for the Project part of the Course Genome Analysis.
+The project involves recreating some of the results obtained by Zhang et in the articel using a subset of their sequencing data (DNA, RNA-seq, TN-seq): 
 
 
 ### Outline of steps:  
