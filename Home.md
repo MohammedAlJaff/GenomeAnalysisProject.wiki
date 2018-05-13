@@ -126,9 +126,11 @@ _Data output:_
 ***
 **Differential expression analysis between rich medium and heat-inactivated serum conditions:** 
 
-_Software:_ **HTSe** - A Python package that will be used for counting reads that map on genomic features.
+_Software:_ **HTSeq(UPPMAX)** - A Python package that will be used for counting reads that map on genomic features.
 
-Notes:
+**DESeq2(UPPMAX & LOCAL)** - An R package included in Bioconductor to estimate variance-mean dependence in the counted reads against gene features under different conditions, and test for differential expression based.
+
+Notes (HISeq):
 
 - BAM alignment files must be previously sorted by position
 
