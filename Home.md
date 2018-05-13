@@ -133,7 +133,13 @@ _Data output:_
 ***
 **Differential expression analysis between rich medium and heat-inactivated serum conditions:** 
 
-_Software:_
+_Software:_ **HTSe** - A Python package that will be used for counting reads that map on genomic features.
+
+Notes:
+
+- BAM alignment files must be previously sorted by position
+
+- The features file (.gff) must not contain nucleotide sequences. You might need to manually remove them to use this tool.
 
 _Data input:_
 
