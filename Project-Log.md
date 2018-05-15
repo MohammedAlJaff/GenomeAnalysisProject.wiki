@@ -45,3 +45,7 @@ got the following out putfiles:
 
 - Downloaded IGV
 - Currently writing Prokka section in wiki....
+
+# 14 may 
+
+- Final(-ish) metadata file in numbers format....(convert to normal csv....maybe) 
