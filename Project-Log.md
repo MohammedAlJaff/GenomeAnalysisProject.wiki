@@ -49,3 +49,9 @@ got the following out putfiles:
 # 14 may 
 
 - Final(-ish) metadata file in numbers format....(convert to normal csv....maybe) 
+
+
+# 16 may 
+
+- indexed "ref genome" which is in our case is the fontig.fasta from canu.
+ 
