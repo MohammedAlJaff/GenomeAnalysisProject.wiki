@@ -64,7 +64,9 @@ NOTE: unfortunatly, due to lack of time, only replicate 2 and 3 for the srum con
 - Deqes2 analysis on htseq table. Instead of using R locally, the Deseq2 moodule in the web app Galaxy was used due to lack of time. Output was a file with 5 columns (gne_id, baseMean, log fold change, p-value, )
 
 
-04:00 - Downloaded Matlab with relevant tool packages. 
+- Downloaded Matlab with relevant tool packages. 
+
+- Volcanoplot with MATLAB failed. Was unable to efficiently make a volcano plot with data labels deside each data point.  
 
 
 
