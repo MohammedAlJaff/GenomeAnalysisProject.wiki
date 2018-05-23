@@ -68,11 +68,8 @@ NOTE: unfortunatly, due to lack of time, only replicate 2 and 3 for the srum con
 
 - Volcanoplot with MATLAB failed. Was unable to efficiently make a volcano plot with data labels deside each data point.  
 
-
-
-
-
-
+- Managed to figure out how to perform synteny comparisons using pairwise blast runs. Much easier than i thought. Basically, set genome1.fasta as the guery and genome2.fasta as the reference/target sequence. 
+- Performed an initial synteny run using a with my contigs against the E. faecium reference genome found in Blast (NCBI web app version). And viewed it in ACT. (will preform)
 
 
 
