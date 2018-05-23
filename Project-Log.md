@@ -54,4 +54,24 @@ got the following out putfiles:
 # 16 may 
 
 - indexed "ref genome" which is in our case is the fontig.fasta from canu.
+
+# 22 may
+
+- HTSEQ table looks good. 
+- Imported htseq table into galaxy web suit and split columns into sperate datsets. (needed for below step). 
+NOTE: unfortunatly, due to lack of time, only replicate 2 and 3 for the srum condition was used. This was so becuace the preprocessing/trimming of the raw rna reads was never done. IE: reads from bhi conditon replicatees 1 2 and 3 as well as serum condition 2 and 3 were used for the differential gene expression analysis. 
+
+- Deqes2 analysis on htseq table. Instead of using R locally, the Deseq2 moodule in the web app Galaxy was used due to lack of time. Output was a file with 5 columns (gne_id, baseMean, log fold change, p-value, )
+
+
+04:00 - Downloaded Matlab with relevant tool packages. 
+
+
+
+
+
+
+
+
+
  
