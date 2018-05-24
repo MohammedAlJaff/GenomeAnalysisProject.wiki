@@ -32,6 +32,8 @@ _Compare genome content, structure and content, of our genome assembly with othe
 
 ***
 
+For a brief description of all the software and data(-types) used in this project, please see section A0.
+
 
 ## Software and Data in the project
 
