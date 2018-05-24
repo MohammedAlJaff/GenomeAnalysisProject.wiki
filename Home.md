@@ -6,7 +6,7 @@ The project involves recreating some of the results obtained by Zhang et in the 
 
 
 
-[Zhang et al - RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9)
+[Zhang et al.: _RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum_](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9)
 
 
 **Long story short** 
