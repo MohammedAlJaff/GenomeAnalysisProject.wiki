@@ -2,3 +2,10 @@
 
 - Show image of synteny act when between our contigs and the ref genome of zhang et al.
 - Mention that two tree major rearrangments obtained and the flips/reversals. Show that this backs up what was reported by quast. 
+
+***
+![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/synteny/ref_whole.png)
+***
+![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/synteny/ref_zoom.png)
+***
+
