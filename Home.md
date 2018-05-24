@@ -19,10 +19,10 @@ _Predict structural and functional regions in the genome assembly and label thes
 _Map RNA-Seq reads to genome assembly and count number of reads that map to each predicted feature._
 
 **A5. Differential expression analysis between rich medium and heat-inactivated serum conditions**
-_Use fancy statistics, filtering and sorting to determine features that are over- and under expressed when   
+_Use fancy statistics, filtering and sorting to determine features that are over- and under expressed in a differnet environmental condition.   
     
-
 **A6. Synteny comparison with closely a related genomes**
+_Compare genome content, structure and content, of our genome assembly with other similar organisms._ 
 
 ***
 
