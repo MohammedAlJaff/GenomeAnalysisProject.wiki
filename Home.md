@@ -2,8 +2,14 @@
 
 **Objective:**
 On this wiki you'll have the preliminary project plan for the Project part of the Course Genome Analysis.
-The project involves recreating some of the results obtained by Zhang et in the articel using a subset of their sequencing data (DNA, RNA-seq, TN-seq). Below, I present an outline of the project. Each step in the outline has a coresponding page which can be accessed in the side bar.  
+The project involves recreating some of the results obtained by Zhang et in the articel using a subset of their sequencing data (DNA, RNA-seq, TN-seq). Below, I present an outline of the project. Each step in the outline has a corresponding page which can be accessed in the side bar. 
 
+
+**Long story short** 
+
+_Our aim is to find gens in the organism _E.faecium_ that are significantly over and under expressed in human serum conditions._ 
+
+***
 
 ### Outline of steps:  
 
