@@ -1,3 +1,7 @@
+_In this section, we compare the genome wide regions of our assembly with that of the final genome assembly from Zhang et al._ 
+***
+
+
 - mention that synteny analysis wast done to see genome scale architechture differences and similarities between our E.faecemum genome assembly and three other organisms: Refernce E.faaeceum from zhang et al, Enterococcus faecalis (gene bank) and ...
 
 - Show image of synteny act when between our contigs and the ref genome of zhang et al.
@@ -10,6 +14,9 @@
 ***
 
 
-
+***
 sanity check
 ![Sanity check for act comparison for ref_zhang vs. ref zhang.](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/synteny/ref_vs_ref_sanity_check.png)
+***
+
+
