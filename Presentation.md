@@ -24,16 +24,16 @@
 
 .
 .
+***
+.
+.
+# Genome Analysis Project
+## Mohammed Al-Jaff
 
+# I Survived Bioinfo boot-camp
 .
 .
-
-.
-..
-
-.
-.
-
+***
 .
 .
 
