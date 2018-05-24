@@ -21,8 +21,10 @@ The project involves recreating some of the results obtained by Zhang et in the 
 ***
 
 
-## Detailed plan: 
+## Software and Data in the project
 
+Below, I have listed the software that is used in this project, description of the software from the student manual and, the required input data as well as the output for the software. 
+*** 
 
 **Genome Assembly with PacBio reads:**. 
 
