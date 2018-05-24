@@ -7,19 +7,17 @@ The project involves recreating some of the results obtained by Zhang et in the 
 
 ### Outline of steps:  
 
-    Genome Assembly with PacBio reads. 
+    A1. Genome Assembly with PacBio reads. 
 
-    Assembly Evaluation
+    A2. Assembly Evaluation
 
-    Structural and Functional annotation
+    A3. Structural and Functional annotation
 
-    Synteny comparison with closely a related genomes
+    A4. RNA-Seq reads alignment against assembled genome
 
-    RNA-Seq reads alignment against assembled genome
-
-    Differential expression analysis between rich medium and heat-inactivated serum conditions. 
-
-
+    A5. Differential expression analysis between rich medium and heat-inactivated serum conditions
+    
+    A.6 Synteny comparison with closely a related genomes
 ***
 
 
