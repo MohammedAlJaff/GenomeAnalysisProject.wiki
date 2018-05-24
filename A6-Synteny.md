@@ -3,12 +3,8 @@ _In this section, we compare the genome wide regions of our assembly with that o
 
 Synteny analysis between our assembly from section A1 and the the complete genome of E.faecium from Zhang et al was performed using paiswise blast searches using the NCBI web-based platform. The below partial screenshot shows that our "efacium.contig.fasta" fast blasted against the ref_genome.fasta:
 
- 
 
-
-
- 
-
+![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/synteny/blast.png)
 
 
 - mention that synteny analysis wast done to see genome scale architechture differences and similarities between our E.faecemum genome assembly and three other organisms: Refernce E.faaeceum from zhang et al, Enterococcus faecalis (gene bank) and ...
