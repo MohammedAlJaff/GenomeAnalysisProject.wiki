@@ -23,7 +23,7 @@ The project involves recreating some of the results obtained by Zhang et in the 
 
 ## Software and Data in the project
 
-Below, I have listed the software that is used in this project, description of the software from the student manual and, the required input data as well as the output for the software. 
+_Below, I have listed the software that is used in this project, description of the software from the student manual and, the required input data as well as the output for the software where it is proper to state._
 *** 
 
 **A1. Genome Assembly with PacBio reads:**. 
