@@ -5,6 +5,10 @@ On this wiki you'll have the preliminary project plan for the Project part of th
 The project involves recreating some of the results obtained by Zhang et in the articel using a subset of their sequencing data (DNA, RNA-seq, TN-seq). Below, I present an outline of the project. Each step in the outline has a corresponding page which can be accessed in the side bar. 
 
 
+
+[Zhang et al - RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9)
+
+
 **Long story short** 
 
 _Our aim is to find gens in the organism _E.faecium_ that are significantly over and under expressed in human serum conditions._ 
