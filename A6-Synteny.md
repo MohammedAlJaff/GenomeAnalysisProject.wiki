@@ -9,3 +9,7 @@
 ![](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/synteny/ref_zoom.png)
 ***
 
+
+
+sanity check
+![Sanity check for act comparison for ref_zhang vs. ref zhang.](https://github.com/MohammedAlJaff/GenomeAnalysisProject/blob/develop/images/synteny/ref_vs_ref_sanity_check.png)
