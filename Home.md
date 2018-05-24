@@ -171,10 +171,6 @@ _Data output:_ tab delimited file
 
 _Software:_ **Satsuma(MAYBE)** - Satsuma is a whole-genome synteny alignment program. It takes two genomes, computes alignments, and then keeps only the parts that are orthologous, i.e. following the conserved order and orientation of features, such as protein coding genes, non-coding genes, or neutral sequences. Satsuma does not require any pre-processing, such as repeat masking, since it will automatically detect ambiguous mappings (from http://satsuma.sourceforge.net/)
 
-_Data input:_ 
-
-_Data output:_
-
 ***
 
 **Visualization Tools**
@@ -184,9 +180,6 @@ Sometimes we will need to visually analyse and inspect genome features (annotati
 _Software:_ **IGV** -  is a visualization tool for interactive exploration of large, integrated genomic datasets useful to analyse different data types (short and long reads and genomic annotation).
 
 _Software:_ **Artemis_Comparison_Tool(ACT)** ​is another visualization tool especially designed for displaying pairwise comparisons between two or more DNA sequences (obtained with BLAST)
-_Data input:_
-
-_Data output:_
 
 
 
