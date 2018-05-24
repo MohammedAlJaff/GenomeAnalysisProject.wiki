@@ -11,7 +11,7 @@ The project involves recreating some of the results obtained by Zhang et in the 
 
 **Long story short** 
 
-_Our aim is to find gens in the organism _E.faecium_ that are significantly over and under expressed in human serum conditions._ 
+_Our aim is to find genes in the organism _E.faecium_ that are significantly over and under expressed in human serum conditions._ 
 
 ***
 
