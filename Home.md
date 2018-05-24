@@ -17,7 +17,7 @@ The project involves recreating some of the results obtained by Zhang et in the 
 
     A5. Differential expression analysis between rich medium and heat-inactivated serum conditions
     
-    A.6 Synteny comparison with closely a related genomes
+    A6. Synteny comparison with closely a related genomes
 ***
 
 
@@ -26,7 +26,7 @@ The project involves recreating some of the results obtained by Zhang et in the 
 Below, I have listed the software that is used in this project, description of the software from the student manual and, the required input data as well as the output for the software. 
 *** 
 
-**Genome Assembly with PacBio reads:**. 
+**A1. Genome Assembly with PacBio reads:**. 
 
 _Software:_ **Canu** - A de novo whole-genome shotgun assembler espessially designed for long read sequencing technologies. 
 
@@ -47,7 +47,7 @@ _Data output:_
     Contigs       -> 'efaecium.contigs.gfa'.
     Unitigs       -> 'efaecium.unitigs.gfa'.
 ***
-**Assembly Evaluation:**
+**A2. Assembly Evaluation:**
 
 _Software:_ 
 **QUAST** - Evaluatues how good a newly generated genome assembly is. Works with and without a reference genome. In the project we use the sequenced genome of E. facieum as the reference genome to compare our assembled genome with. 
@@ -99,16 +99,8 @@ _Data output:_
     efaecium.err - Unacceptable annotations - the NCBI discrepancy report.
 
 ***
-**Synteny comparison with closely a related genomes:**
 
-_Software:_ **Satsuma(MAYBE)** - Satsuma is a whole-genome synteny alignment program. It takes two genomes, computes alignments, and then keeps only the parts that are orthologous, i.e. following the conserved order and orientation of features, such as protein coding genes, non-coding genes, or neutral sequences. Satsuma does not require any pre-processing, such as repeat masking, since it will automatically detect ambiguous mappings (from http://satsuma.sourceforge.net/)
-
-_Data input:_ 
-
-_Data output:_
-
-***
-**RNA-Seq reads alignment against assembled genome:**
+**A4. RNA-Seq reads alignment against assembled genome:**
 
 Aligning reads against a reference can be something you want to do either to determine the reads coverage, to improve or correct an assembly, or to account for differential expression of certain genes, among others. (from the student manual)
 
@@ -128,7 +120,7 @@ _Data input:_
 
 _Data output:_
 ***
-**Differential expression analysis between rich medium and heat-inactivated serum conditions:** 
+**A5. Differential expression analysis between rich medium and heat-inactivated serum conditions:** 
 
 After mapping RNA reads to a reference, we want to know how many reads map to different genomic features (i. e. genes) or to a specific contigs which is important because we are looking at the expression of particular genes and doing a differential expression analysis. (from the student manual)
 
@@ -148,6 +140,16 @@ Notes (HISeq):
 _Data input:_
 
 _Data output:_
+***
+
+**A6. Synteny comparison with closely a related genomes:**
+
+_Software:_ **Satsuma(MAYBE)** - Satsuma is a whole-genome synteny alignment program. It takes two genomes, computes alignments, and then keeps only the parts that are orthologous, i.e. following the conserved order and orientation of features, such as protein coding genes, non-coding genes, or neutral sequences. Satsuma does not require any pre-processing, such as repeat masking, since it will automatically detect ambiguous mappings (from http://satsuma.sourceforge.net/)
+
+_Data input:_ 
+
+_Data output:_
+
 ***
 
 **Visualization Tools**
