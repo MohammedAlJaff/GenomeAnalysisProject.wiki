@@ -7,17 +7,23 @@ The project involves recreating some of the results obtained by Zhang et in the 
 
 ### Outline of steps:  
 
-    A1. Genome Assembly with PacBio reads. 
+**A1. Genome Assembly with PacBio reads**
+_Assemble a working bunch of contigs that will work as our genome from Illumina reads._
 
-    A2. Assembly Evaluation
+**A2. Assembly Evaluation** _Evaluate the quality of the assembled genome to see if things have gone horribly wrong_
 
-    A3. Structural and Functional annotation
+**A3. Structural and Functional annotation**
+_Predict structural and functional regions in the genome assembly and label these regions, as interesting features, with relevant info if possible._  
 
-    A4. RNA-Seq reads alignment against assembled genome
+**A4. RNA-Seq reads alignment against assembled genome**
+_Map RNA-Seq reads to genome assembly and count number of reads that map to each predicted feature._
 
-    A5. Differential expression analysis between rich medium and heat-inactivated serum conditions
+**A5. Differential expression analysis between rich medium and heat-inactivated serum conditions**
+_Use fancy statistics, filtering and sorting to determine features that are over- and under expressed when   
     
-    A6. Synteny comparison with closely a related genomes
+
+**A6. Synteny comparison with closely a related genomes**
+
 ***
 
 
