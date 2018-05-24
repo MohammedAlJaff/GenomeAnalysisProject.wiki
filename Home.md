@@ -122,9 +122,15 @@ Notes:
 - In the process of obtaining a position-sorted final alignment, it is easy to generate several intermediate and dispensable files of large sizes. To avoid this, make sure that you ​pipe all your SAMtools inputs and outputs in one command to obtain directly a sorted BAM output file when you align your reads against an assembly.
 
 
-_Data input:_
+_Data input:_ Illumina RNA-Seq pair-end reads reads 
+   
+    trim_paired_ERRXXXXX_pass_1.fastq.gz	
+    trim_paired_ERRXXXXX_pass_2.fastq.gz
 
-_Data output:_
+_Data output:_ BAM files
+ 
+    bwa_rna_CONDITION_X_repY_.bam
+
 ***
 **A5. Differential expression analysis between rich medium and heat-inactivated serum conditions:** 
 
@@ -135,7 +141,7 @@ To compare gene expression between samples, first, we need to count the amount o
 
 _Software:_ **HTSeq(UPPMAX)** - A Python package that will be used for counting reads that map on genomic features.
 
-_Software:_ **DESeq2(UPPMAX & LOCAL)** - An R package included in Bioconductor to estimate variance-mean dependence in the counted reads against gene features under different conditions, and test for differential expression based.
+_Software:_ **DESeq2(UPPMAX & LOCAL & GALAXY)** - An R package included in Bioconductor to estimate variance-mean dependence in the counted reads against gene features under different conditions, and test for differential expression based.
 
 Notes (HISeq):
 
@@ -143,9 +149,16 @@ Notes (HISeq):
 
 - The features file (.gff) must not contain nucleotide sequences. You might need to manually remove them to use this tool.
 
-_Data input:_
+_Data input:_ BAM-files for a given replicate + .gff file 
 
-_Data output:_
+    bwa_rna_CONDITION_X_repY_.bam
+    efaecium.gff 
+   
+
+_Data output:_ tab delimited file
+
+    htseq_bhi123_serum23.txt
+
 ***
 
 **A6. Synteny comparison with closely a related genomes:**
